@@ -1,0 +1,190 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.subtitle {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.inputRow {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.inputWrapper {
+  position: relative;
+  flex: 1;
+}
+
+.input {
+  width: 100%;
+  padding: 8px 36px 8px 12px;
+  background: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  border-color: #a78bfa;
+}
+
+.inputError {
+  border-color: red;
+}
+
+.errorIcon {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: red;
+  font-size: 20px;
+}
+
+.button {
+  padding: 8px 16px;
+  background: #444;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #555;
+}
+
+.patternList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.patternItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #2a2a2a;
+  border-radius: 6px;
+}
+
+.patternCode {
+  color: #a78bfa;
+  font-size: 14px;
+}
+
+.deleteButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #aaa;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.deleteButton:hover {
+  color: #fff;
+}
+
+.intervalInput {
+  width: 80px;
+  padding: 8px 12px;
+  background: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.intervalInput:focus {
+  border-color: #a78bfa;
+}
+
+.savedMessage {
+  color: #86efac;
+  font-size: 14px;
+}
+
+.unit {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.themeList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.themeButton {
+  padding: 8px 16px;
+  background: var(--bg-item);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.themeButton:hover {
+  background: var(--bg-item-hover);
+}
+
+.themeButtonActive {
+  border-color: var(--text-accent);
+  color: var(--text-accent);
+}
+
+.sectionTitleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.iconButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.iconButton:hover {
+  color: var(--text-primary);
+  background: var(--bg-item);
+}
